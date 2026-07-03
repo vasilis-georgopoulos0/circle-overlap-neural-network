@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "Circle Overlap Detection and Quantification with a Dual Head Neural Network"
+message: "If you use this repository, please cite it using the metadata in this file."
+type: software
+authors:
+  - family-names: Georgopoulos
+    given-names: Vasileios
+year: 2025
+keywords:
+  - neural networks
+  - synthetic data
+  - multi task learning
+  - regression
+  - classification
+  - geometry
+license: MIT
+repository-code: "https://github.com/<username>/circle-overlap-neural-network"

@@ -1,0 +1,12 @@
+name: circle-overlap-neural-network
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy
+  - matplotlib
+  - scikit-learn
+  - pydot
+  - pip
+  - pip:
+      - tensorflow
